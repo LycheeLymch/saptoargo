@@ -1,0 +1,3 @@
+This folder is for room images uploaded from admin panel.
+Supported formats: JPG, PNG, GIF, WEBP
+Max size: 5MB (configurable in php.ini)
